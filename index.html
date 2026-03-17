@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Daniel Digital Store</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body{
+  font-family: Arial;
+  background:#f5f5f5;
+  margin:0;
+}
+.header{
+  background:#0A66FF;
+  color:white;
+  padding:25px;
+  text-align:center;
+}
+.container{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  padding:30px;
+}
+.product{
+  background:white;
+  width:280px;
+  margin:15px;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  text-align:center;
+}
+.product img{
+  width:100%;
+  border-radius:10px;
+}
+.price{
+  font-size:20px;
+  color:#0A66FF;
+  font-weight:bold;
+}
+.buy-btn{
+  background:#0A66FF;
+  color:white;
+  border:none;
+  padding:12px 20px;
+  border-radius:5px;
+  cursor:pointer;
+  font-size:16px;
+}
+.buy-btn:hover{
+  background:#004ecc;
+}
+</style>
+</head>
+
+<body>
+<div class="header">
+<h1>Daniel Digital Store</h1>
+<p>Powerful Digital Products for Growth</p>
+</div>
+
+<div class="container">
+  <div class="product">
+    <img src="https://via.placeholder.com/300x200">
+    <h3>Astrology Ebook</h3>
+    <p>Discover secrets of zodiac personalities.</p>
+    <p class="price">Tsh 10,000</p>
+    <button class="buy-btn" onclick="window.location.href='https://wa.me/255769131978'">Buy Now</button>
+  </div>
+</div>
+
+</body>
+</html>
